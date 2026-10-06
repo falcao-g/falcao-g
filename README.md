@@ -21,7 +21,7 @@
        <img alt="dev.to" src="https://img.shields.io/badge/dev.to-%2308090A.svg?&style=for-the-badge&logo=dev.to&logoColor=white"/>
      </a>
     <a href="https://calendar.app.google/uwa4nPjzLgdoG7Tg7">
-        <img alt="Agendar conversa" src="https://img.shields.io/badge/Agendar%20conversa-4285F4?style=for-the-badge&logo=googlecalendar&logoColor=white"/>
+        <img alt="Book a time" src="https://img.shields.io/badge/Book%20a%20time-4285F4?style=for-the-badge&logo=googlecalendar&logoColor=white"/>
     </a>
 </p>
 
