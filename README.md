@@ -1,13 +1,10 @@
 <h2 align="center"> Falcão </h1>
 
 <p align="center">
-    <b>Bot developer | CS undergraduate | Competitive programmer | Robotics enthusiast | Cat owner | 🐍🤖🐱</b>
+    <b>Competitive programmer | CS undergraduate | Education Researcher | Robotics enthusiast | Cat owner</b>
 </p>
 
 <p align="center">
-    <a href="https://bsky.app/profile/falcao-g.bsky.social">
-        <img alt="Bluesky" src="https://img.shields.io/badge/bluesky-%231DA1F2.svg?style=for-the-badge&logo=bluesky&logoColor=white">
-    </a>
     <a href="https://www.linkedin.com/in/falcao-g">
         <img alt="Linkedin" src="https://img.shields.io/badge/LinkedIn-307cc5?style=for-the-badge&logo=linkedin&logoColor=white"/>
     </a>
@@ -23,6 +20,9 @@
      <a href="https://dev.to/falcao_g">
        <img alt="dev.to" src="https://img.shields.io/badge/dev.to-%2308090A.svg?&style=for-the-badge&logo=dev.to&logoColor=white"/>
      </a>
+    <a href="https://calendar.app.google/uwa4nPjzLgdoG7Tg7">
+        <img alt="Agendar conversa" src="https://img.shields.io/badge/Agendar%20conversa-4285F4?style=for-the-badge&logo=googlecalendar&logoColor=white"/>
+    </a>
 </p>
 
 <div align="center">
@@ -31,16 +31,16 @@
 </div>
 
 ## **🐱‍💻 About me:**
-* 👨‍💻 Gabriel Falcão, 19 years
-* 🤖 I love building discord bots and studying for programming competitions
-* 📚 Currently studying Data structures, C++ and Typescript
-* 🧠 I'm enthusiastic about robotics and educational programs
+* 👨‍💻 Gabriel Falcão, 21 years
+* 🤖 I love studying for programming competitions and researching computer education
+* 📚 Currently studying Data structures, C++ and Graphs
+* 🧠 I'm enthusiastic about robotics and information science
 * 🌐 I like creating and supporting open source projects
 * 💜 I'm always trying to be a reference for everyone in my topics of interest
 
 ## 💻 Skills and Tools
 
-![My skills and tools: html,css,js,nodejs,typescript,c,cpp,vue,nuxtjs,django,express,netlify,postgres,mongodb,bots,raspberrypi,linux,bash,git,vscode,github,vercel,markdown,arduino,postman](https://skillicons.dev/icons?i=py,html,css,js,nodejs,typescript,c,cpp,express,netlify,postgres,mongodb,bots,raspberrypi,linux,bash,git,vscode,github,vercel,markdown,arduino,postman&theme=dark&perline=13)
+![My skills and tools: html,css,js,nodejs,typescript,c,cpp,vue,nuxtjs,django,express,netlify,postgres,mongodb,bots,raspberrypi,linux,bash,git,vscode,github,vercel,markdown,arduino,postman](https://skillicons.dev/icons?i=py,html,css,js,nodejs,typescript,c,cpp,express,netlify,postgres,mongodb,bots,raspberrypi,linux,bash,git,vscode,github,vercel,arduino,postman&theme=dark&perline=13)
 
 ## ✍️ **My dev.to articles:**
 
