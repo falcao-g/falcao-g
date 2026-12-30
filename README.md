@@ -48,11 +48,11 @@
 ### 🧠 [Introductory book on Competitive Programming (PT-BR)](https://facompetindo.gitbook.io/programacao-competitiva/) 
 
 ### 🎈 Programming Competition's Journals
-- [Building Competitive Programmers from Day One: The FACOMpetindo Training Model] - IOI Journal, 20th edition, 2026
-- [Aprendizagem na Era do Offload Cognitivo e o Papel da Programação Competitiva] - Revista Maratona SBC de Programação, 2nd edition, 2026
+- [Building Competitive Programmers from Day One: The FACOMpetindo Training Model](https://ioinformatics.org/journal/v20_2026_17_30_Falcao.pdf) - IOI Journal, 20th edition, 2026
+- [Aprendizagem na Era do Offload Cognitivo e o Papel da Programação Competitiva](https://books-sol.sbc.org.br/index.php/sbc/catalog/view/212/949/2040) - Revista Maratona SBC de Programação, 2nd edition, 2026
 
 ### 📜 Full Papers:
-- [An Integer Linear Programming and Biased Random-Key Genetic Algorithm for the Sequence-to-Graph Alignment Problem with Vertex Label Modification](https://proceedings.science/proceedings/sbpo-2026/paper/233006?lang=pt-br) - ENIAC Proceedings, 2026 - 3rd place in Best Papers Undergraduate Track
+- [An Integer Linear Programming and Biased Random-Key Genetic Algorithm for the Sequence-to-Graph Alignment Problem with Vertex Label Modification](https://proceedings.science/proceedings/sbpo-2026/paper/233006?lang=pt-br) - ENIAC Proceedings, 2026 - 3rd Place in Best Papers Undergraduate Track
 - [Uma Metaheurística VNS para o Problema de Alinhamento Sequência-Grafo com Modificação de Rótulos](https://sol.sbc.org.br/index.php/eniac/article/view/47073) - SBPO Proceedings, 2026
 
 ### 🗺️ Dev.to Articles:
